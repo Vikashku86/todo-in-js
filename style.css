@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border-radius: 5px
+}
+.todolist {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center;     
+  gap: 10px;
+}
+
+.todolist input {
+  padding: 8px;
+  width: 200px;
+ 
+}
+
+.todolist button {
+  padding: 8px 16px;
+  cursor: pointer;
+
+}
+
+.reset {
+  background: red;
+  color: white;
+  border: none;
+}
